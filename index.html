@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Signals">
+<title>Signals</title>
+<style>
+body{margin:0;background:#0d1117;color:#e6edf3;font:15px -apple-system,sans-serif;padding:env(safe-area-inset-top) 12px 40px}
+nav{display:flex;gap:6px;overflow-x:auto;padding:12px 0}
+button{background:#21262d;color:inherit;border:0;border-radius:16px;padding:8px 14px;font:inherit;white-space:nowrap}
+button.on{background:#d4a017;color:#000;font-weight:600}
+#chart{height:52vh}
+.card{background:#161b22;border-radius:12px;padding:12px;margin-top:10px}
+.BUY{color:#3fb950;font-weight:700}.SELL{color:#f85149;font-weight:700}
+small{color:#8b949e}
+</style></head><body>
+<nav id="tabs"></nav>
+<nav id="strats"></nav>
+<div id="chart"></div>
+<div class="card" id="analysis">Loading…</div>
+<div id="list"></div>
+<p><small>Automated indicator signals, not financial advice. Gold, NAS100 and oil levels come from futures prices, which differ from your broker: use the TP/SL distances from your own entry.</small></p>
+<script>
+const TV={XAUUSD:"OANDA:XAUUSD",BTCUSD:"BITSTAMP:BTCUSD",GBPUSD:"OANDA:GBPUSD",EURUSD:"OANDA:EURUSD",USDJPY:"OANDA:USDJPY",GBPJPY:"OANDA:GBPJPY",EURJPY:"OANDA:EURJPY",NAS100:"OANDA:NAS100USD",USOIL:"OANDA:WTICOUSD"};
+let current="XAUUSD",data=null,failed=false;
+const ST={fib:"Fib 0.71",crt:"CRT",smc:"SMC",mss:"Structure Shift",crtsmc:"CRT+SMC",ny:"NY Session"};
+let strat="fib";
+try{const x=localStorage.getItem("strat");if(ST[x])strat=x}catch(e){}
+const $=id=>document.getElementById(id);
+const when=t=>new Date(t*1000).toLocaleString([], {day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+function chart(){
+  const q=new URLSearchParams({symbol:TV[current],interval:"15",theme:"dark",timezone:"Africa/Johannesburg",hidesidetoolbar:"1"});
+  $("chart").innerHTML=`<iframe src="https://s.tradingview.com/widgetembed/?${q}" style="width:100%;height:100%;border:0"></iframe>`;
+}
+function render(){
+  $("tabs").innerHTML="";
+  for(const s in TV){const b=document.createElement("button");b.textContent=s;b.className=s===current?"on":"";b.onclick=()=>{current=s;chart();render()};$("tabs").append(b)}
+  $("strats").innerHTML="";
+  for(const k in ST){const b=document.createElement("button");b.textContent=ST[k];b.className=k===strat?"on":"";b.onclick=()=>{strat=k;try{localStorage.setItem("strat",k)}catch(e){}render()};$("strats").append(b)}
+  if(!data){$("analysis").textContent=failed?"No scan results yet. Run the 'signals' workflow once on GitHub.":"Loading…";return}
+  const m=data.markets[current], bt=m&&m.backtest&&m.backtest[strat];
+  $("analysis").innerHTML=bt?`<b>${current} ${m.price}</b><p>${m.analysis}</p><small>${ST[strat]} backtest, last 60 days: ${bt.trades} trades, ${bt.winRate}% wins, ${bt.netR}R before spread.<br>Last candle ${when(m.updated)}</small>`:"No data for this market yet.";
+  const list=data.signals.filter(s=>s.symbol===current&&s.strategy===strat);
+  $("list").innerHTML=list.length?list.map(s=>{const dp=(String(s.entry).split(".")[1]||"").length;
+    return `<div class="card"><span class="${s.side}">${s.side}${s.limit?" LIMIT":""}</span> · ${s.status} <small>${when(s.time)}</small><br>Entry <b>${s.entry}</b><br>TP <b>${s.tp}</b> <small>(${Math.abs(s.tp-s.entry).toFixed(dp)} away)</small><br>SL <b>${s.sl}</b> <small>(${Math.abs(s.entry-s.sl).toFixed(dp)} away)</small>${s.fib?`<br><small>Fib 0: ${s.fib[0]} · 0.71: ${s.fib[1]} · 1: ${s.fib[2]}</small>`:""}</div>`}).join(""):`<div class="card">No ${ST[strat]} signals yet for this market.</div>`;
+}
+async function load(){
+  // On GitHub Pages, read the newest results straight from the repository.
+  const host=location.hostname, repo=location.pathname.split("/")[1];
+  const url=host.endsWith(".github.io")?`https://raw.githubusercontent.com/${host.split(".")[0]}/${repo}/main/signals.json`:"signals.json";
+  try{const r=await fetch(url+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;data=await r.json()}catch(e){failed=true}
+  render();
+}
+chart();render();load();setInterval(load,60000);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)load()});
+</script></body></html>
