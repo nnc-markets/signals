@@ -1,0 +1,351 @@
+{
+ "v": 2,
+ "last": {
+  "XAUUSD": 1798671600,
+  "BTCUSD": 1798673400,
+  "GBPUSD": 1798673400,
+  "EURUSD": 1798673400,
+  "USDJPY": 1798673400,
+  "GBPJPY": 1798673400,
+  "EURJPY": 1798673400,
+  "NAS100": 1798671600,
+  "USOIL": 1798671600
+ },
+ "markets": {
+  "XAUUSD": {
+   "price": 3534.5,
+   "updated": 1798672500,
+   "backtest": {
+    "fib": {
+     "trades": 46,
+     "winRate": 26,
+     "netR": -7.6
+    },
+    "crt": {
+     "trades": 169,
+     "winRate": 32,
+     "netR": -6.6
+    },
+    "smc": {
+     "trades": 47,
+     "winRate": 34,
+     "netR": 1.0
+    },
+    "mss": {
+     "trades": 63,
+     "winRate": 40,
+     "netR": 12.0
+    },
+    "crtsmc": {
+     "trades": 3,
+     "winRate": 100,
+     "netR": 4.5
+    },
+    "ny": {
+     "trades": 35,
+     "winRate": 26,
+     "netR": -0.7
+    }
+   },
+   "analysis": "15m structure: Ranging / mixed. Liquidity above 3541.90, below 3528.60."
+  },
+  "BTCUSD": {
+   "price": 49755.07,
+   "updated": 1798674300,
+   "backtest": {
+    "fib": {
+     "trades": 74,
+     "winRate": 23,
+     "netR": -19.8
+    },
+    "crt": {
+     "trades": 227,
+     "winRate": 41,
+     "netR": 53.1
+    },
+    "smc": {
+     "trades": 60,
+     "winRate": 22,
+     "netR": -21.0
+    },
+    "mss": {
+     "trades": 87,
+     "winRate": 40,
+     "netR": 18.0
+    },
+    "crtsmc": {
+     "trades": 8,
+     "winRate": 25,
+     "netR": -3.7
+    },
+    "ny": {
+     "trades": 37,
+     "winRate": 24,
+     "netR": 18.4
+    }
+   },
+   "analysis": "15m structure: Bullish (higher high and higher low). Liquidity above 49900.00, below 48171.21."
+  },
+  "GBPUSD": {
+   "price": 1.27003,
+   "updated": 1798674300,
+   "backtest": {
+    "fib": {
+     "trades": 67,
+     "winRate": 28,
+     "netR": -6.3
+    },
+    "crt": {
+     "trades": 198,
+     "winRate": 32,
+     "netR": -19.2
+    },
+    "smc": {
+     "trades": 58,
+     "winRate": 33,
+     "netR": -1.0
+    },
+    "mss": {
+     "trades": 99,
+     "winRate": 26,
+     "netR": -21.0
+    },
+    "crtsmc": {
+     "trades": 3,
+     "winRate": 33,
+     "netR": -1.0
+    },
+    "ny": {
+     "trades": 40,
+     "winRate": 25,
+     "netR": 0.2
+    }
+   },
+   "analysis": "15m structure: Ranging / mixed. Liquidity above 1.27105, below 1.26978."
+  },
+  "EURUSD": {
+   "price": 1.06,
+   "updated": 1798674300,
+   "backtest": {
+    "fib": {
+     "trades": 38,
+     "winRate": 18,
+     "netR": -15.5
+    },
+    "crt": {
+     "trades": 114,
+     "winRate": 32,
+     "netR": -13.9
+    },
+    "smc": {
+     "trades": 40,
+     "winRate": 30,
+     "netR": -4.0
+    },
+    "mss": {
+     "trades": 65,
+     "winRate": 40,
+     "netR": 13.0
+    },
+    "crtsmc": {
+     "trades": 1,
+     "winRate": 0,
+     "netR": -1.0
+    },
+    "ny": {
+     "trades": 29,
+     "winRate": 14,
+     "netR": -8.9
+    }
+   },
+   "analysis": "15m structure: Ranging / mixed. Liquidity above 1.06135, below 1.05988."
+  },
+  "USDJPY": {
+   "price": 162.421,
+   "updated": 1798674300,
+   "backtest": {
+    "fib": {
+     "trades": 50,
+     "winRate": 32,
+     "netR": 1.0
+    },
+    "crt": {
+     "trades": 225,
+     "winRate": 29,
+     "netR": -19.8
+    },
+    "smc": {
+     "trades": 44,
+     "winRate": 43,
+     "netR": 13.0
+    },
+    "mss": {
+     "trades": 67,
+     "winRate": 30,
+     "netR": -7.0
+    },
+    "crtsmc": {
+     "trades": 4,
+     "winRate": 50,
+     "netR": 2.7
+    },
+    "ny": {
+     "trades": 41,
+     "winRate": 27,
+     "netR": 7.5
+    }
+   },
+   "analysis": "15m structure: Ranging / mixed. Liquidity above 162.463, below 162.211."
+  },
+  "GBPJPY": {
+   "price": 206.262,
+   "updated": 1798674300,
+   "backtest": {
+    "fib": {
+     "trades": 66,
+     "winRate": 30,
+     "netR": -1.8
+    },
+    "crt": {
+     "trades": 217,
+     "winRate": 26,
+     "netR": -49.3
+    },
+    "smc": {
+     "trades": 64,
+     "winRate": 36,
+     "netR": 5.0
+    },
+    "mss": {
+     "trades": 83,
+     "winRate": 30,
+     "netR": -8.0
+    },
+    "crtsmc": {
+     "trades": 4,
+     "winRate": 50,
+     "netR": 0.2
+    },
+    "ny": {
+     "trades": 36,
+     "winRate": 17,
+     "netR": -5.8
+    }
+   },
+   "analysis": "15m structure: Bullish (higher high and higher low). Liquidity above 206.430, below 206.130."
+  },
+  "EURJPY": {
+   "price": 172.124,
+   "updated": 1798674300,
+   "backtest": {
+    "fib": {
+     "trades": 62,
+     "winRate": 26,
+     "netR": -10.8
+    },
+    "crt": {
+     "trades": 218,
+     "winRate": 30,
+     "netR": -13.3
+    },
+    "smc": {
+     "trades": 42,
+     "winRate": 33,
+     "netR": 0.0
+    },
+    "mss": {
+     "trades": 81,
+     "winRate": 32,
+     "netR": -3.0
+    },
+    "crtsmc": {
+     "trades": 5,
+     "winRate": 20,
+     "netR": -2.2
+    },
+    "ny": {
+     "trades": 36,
+     "winRate": 8,
+     "netR": -23.1
+    }
+   },
+   "analysis": "15m structure: Bullish (higher high and higher low). Liquidity above 172.176, below 172.025."
+  },
+  "NAS100": {
+   "price": 27807.0,
+   "updated": 1798672500,
+   "backtest": {
+    "fib": {
+     "trades": 48,
+     "winRate": 25,
+     "netR": -9.7
+    },
+    "crt": {
+     "trades": 167,
+     "winRate": 31,
+     "netR": -16.1
+    },
+    "smc": {
+     "trades": 37,
+     "winRate": 32,
+     "netR": -1.0
+    },
+    "mss": {
+     "trades": 70,
+     "winRate": 26,
+     "netR": -16.0
+    },
+    "crtsmc": {
+     "trades": 0,
+     "winRate": 0,
+     "netR": 0.0
+    },
+    "ny": {
+     "trades": 38,
+     "winRate": 21,
+     "netR": -12.9
+    }
+   },
+   "analysis": "15m structure: Bearish (lower high and lower low). Liquidity above 27866.0, below 27631.0."
+  },
+  "USOIL": {
+   "price": 77.42,
+   "updated": 1798672500,
+   "backtest": {
+    "fib": {
+     "trades": 35,
+     "winRate": 23,
+     "netR": -9.5
+    },
+    "crt": {
+     "trades": 178,
+     "winRate": 36,
+     "netR": 5.0
+    },
+    "smc": {
+     "trades": 45,
+     "winRate": 49,
+     "netR": 21.0
+    },
+    "mss": {
+     "trades": 61,
+     "winRate": 30,
+     "netR": -7.0
+    },
+    "crtsmc": {
+     "trades": 0,
+     "winRate": 0,
+     "netR": 0.0
+    },
+    "ny": {
+     "trades": 33,
+     "winRate": 15,
+     "netR": -8.4
+    }
+   },
+   "analysis": "15m structure: Bearish (lower high and lower low). Liquidity above 76.90, below 76.18."
+  }
+ },
+ "signals": [],
+ "scanned": 1798674535
+}
