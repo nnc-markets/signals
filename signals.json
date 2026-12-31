@@ -1,20 +1,20 @@
 {
  "v": 2,
  "last": {
-  "XAUUSD": 1798732800,
-  "BTCUSD": 1798733700,
-  "GBPUSD": 1798733700,
-  "EURUSD": 1798733700,
-  "USDJPY": 1798733700,
-  "GBPJPY": 1798733700,
-  "EURJPY": 1798733700,
-  "NAS100": 1798732800,
-  "USOIL": 1798732800
+  "XAUUSD": 1798750800,
+  "BTCUSD": 1798753500,
+  "GBPUSD": 1798753500,
+  "EURUSD": 1798753500,
+  "USDJPY": 1798753500,
+  "GBPJPY": 1798753500,
+  "EURJPY": 1798753500,
+  "NAS100": 1798750800,
+  "USOIL": 1798750800
  },
  "markets": {
   "XAUUSD": {
-   "price": 3581.8,
-   "updated": 1798733700,
+   "price": 3584.8,
+   "updated": 1798751700,
    "backtest": {
     "fib": {
      "trades": 47,
@@ -42,16 +42,16 @@
      "netR": 4.5
     },
     "ny": {
-     "trades": 35,
-     "winRate": 26,
-     "netR": -0.7
+     "trades": 36,
+     "winRate": 25,
+     "netR": -1.7
     }
    },
-   "analysis": "15m structure: Bullish (higher high and higher low). Liquidity above 3606.00, below 3584.50."
+   "analysis": "15m structure: Ranging / mixed. Liquidity above 3591.20, below 3586.20."
   },
   "BTCUSD": {
-   "price": 49175.2,
-   "updated": 1798734600,
+   "price": 49351.31,
+   "updated": 1798754400,
    "backtest": {
     "fib": {
      "trades": 76,
@@ -84,11 +84,11 @@
      "netR": 26.7
     }
    },
-   "analysis": "15m structure: Ranging / mixed. Liquidity above 51146.33, below 50756.47."
+   "analysis": "15m structure: Ranging / mixed. Liquidity above 49408.45, below 49091.56."
   },
   "GBPUSD": {
-   "price": 1.26878,
-   "updated": 1798734600,
+   "price": 1.2667,
+   "updated": 1798754400,
    "backtest": {
     "fib": {
      "trades": 69,
@@ -96,9 +96,9 @@
      "netR": -8.3
     },
     "crt": {
-     "trades": 197,
-     "winRate": 31,
-     "netR": -23.6
+     "trades": 200,
+     "winRate": 30,
+     "netR": -26.6
     },
     "smc": {
      "trades": 58,
@@ -121,11 +121,11 @@
      "netR": 1.2
     }
    },
-   "analysis": "15m structure: Bearish (lower high and lower low). Liquidity above 1.27079, below 1.26855."
+   "analysis": "15m structure: Bearish (lower high and lower low). Liquidity above 1.26773, below 1.26661."
   },
   "EURUSD": {
-   "price": 1.05619,
-   "updated": 1798734600,
+   "price": 1.05452,
+   "updated": 1798754400,
    "backtest": {
     "fib": {
      "trades": 37,
@@ -133,9 +133,9 @@
      "netR": -17.8
     },
     "crt": {
-     "trades": 112,
+     "trades": 113,
      "winRate": 31,
-     "netR": -14.3
+     "netR": -15.3
     },
     "smc": {
      "trades": 39,
@@ -143,9 +143,9 @@
      "netR": -6.0
     },
     "mss": {
-     "trades": 64,
-     "winRate": 41,
-     "netR": 14.0
+     "trades": 65,
+     "winRate": 40,
+     "netR": 13.0
     },
     "crtsmc": {
      "trades": 1,
@@ -161,8 +161,8 @@
    "analysis": "15m structure: Bearish (lower high and lower low). Liquidity above 1.05865, below 1.05719."
   },
   "USDJPY": {
-   "price": 162.836,
-   "updated": 1798734600,
+   "price": 162.94,
+   "updated": 1798754400,
    "backtest": {
     "fib": {
      "trades": 49,
@@ -170,9 +170,9 @@
      "netR": 2.0
     },
     "crt": {
-     "trades": 225,
+     "trades": 226,
      "winRate": 28,
-     "netR": -22.3
+     "netR": -23.3
     },
     "smc": {
      "trades": 44,
@@ -195,11 +195,11 @@
      "netR": 6.0
     }
    },
-   "analysis": "15m structure: Bullish (higher high and higher low). Liquidity above 162.816, below 162.696."
+   "analysis": "15m structure: Bullish (higher high and higher low). Liquidity above 162.989, below 162.921."
   },
   "GBPJPY": {
-   "price": 206.583,
-   "updated": 1798734600,
+   "price": 206.326,
+   "updated": 1798754400,
    "backtest": {
     "fib": {
      "trades": 66,
@@ -207,9 +207,9 @@
      "netR": -1.8
     },
     "crt": {
-     "trades": 217,
+     "trades": 218,
      "winRate": 26,
-     "netR": -45.7
+     "netR": -46.7
     },
     "smc": {
      "trades": 63,
@@ -232,11 +232,11 @@
      "netR": -4.8
     }
    },
-   "analysis": "15m structure: Bearish (lower high and lower low). Liquidity above 206.738, below 206.365."
+   "analysis": "15m structure: Bearish (lower high and lower low). Liquidity above 206.523, below 206.356."
   },
   "EURJPY": {
-   "price": 171.941,
-   "updated": 1798734600,
+   "price": 171.774,
+   "updated": 1798754400,
    "backtest": {
     "fib": {
      "trades": 61,
@@ -244,9 +244,9 @@
      "netR": -13.1
     },
     "crt": {
-     "trades": 215,
+     "trades": 216,
      "winRate": 30,
-     "netR": -10.5
+     "netR": -11.5
     },
     "smc": {
      "trades": 40,
@@ -269,11 +269,11 @@
      "netR": -23.1
     }
    },
-   "analysis": "15m structure: Bullish (higher high and higher low). Liquidity above 172.260, below 172.011."
+   "analysis": "15m structure: Bearish (lower high and lower low). Liquidity above 171.792, below 171.668."
   },
   "NAS100": {
-   "price": 27435.2,
-   "updated": 1798733700,
+   "price": 27501.2,
+   "updated": 1798751700,
    "backtest": {
     "fib": {
      "trades": 47,
@@ -281,9 +281,9 @@
      "netR": -8.7
     },
     "crt": {
-     "trades": 163,
-     "winRate": 31,
-     "netR": -14.5
+     "trades": 164,
+     "winRate": 32,
+     "netR": -13.1
     },
     "smc": {
      "trades": 40,
@@ -291,9 +291,9 @@
      "netR": -1.0
     },
     "mss": {
-     "trades": 68,
-     "winRate": 26,
-     "netR": -14.0
+     "trades": 69,
+     "winRate": 28,
+     "netR": -12.0
     },
     "crtsmc": {
      "trades": 0,
@@ -306,11 +306,11 @@
      "netR": -10.0
     }
    },
-   "analysis": "15m structure: Ranging / mixed. Liquidity above 27787.5, below 27584.2."
+   "analysis": "15m structure: Ranging / mixed. Liquidity above 27417.0, below 27584.2."
   },
   "USOIL": {
-   "price": 81.16,
-   "updated": 1798733700,
+   "price": 80.64,
+   "updated": 1798751700,
    "backtest": {
     "fib": {
      "trades": 36,
@@ -343,10 +343,39 @@
      "netR": -8.4
     }
    },
-   "analysis": "15m structure: Ranging / mixed. Liquidity above 81.64, below 80.16."
+   "analysis": "15m structure: Bearish (lower high and lower low). Liquidity above 80.75, below 80.54."
   }
  },
  "signals": [
+  {
+   "side": "SELL",
+   "entry": 206.448,
+   "sl": 206.533,
+   "tp": 206.263,
+   "limit": true,
+   "fib": [
+    206.263,
+    206.448,
+    206.523
+   ],
+   "time": 1798754400,
+   "status": "PENDING",
+   "age": 0,
+   "symbol": "GBPJPY",
+   "strategy": "fib"
+  },
+  {
+   "side": "BUY",
+   "entry": 1.2667,
+   "sl": 1.26656,
+   "tp": 1.26748,
+   "limit": false,
+   "time": 1798754400,
+   "status": "OPEN",
+   "age": 0,
+   "symbol": "GBPUSD",
+   "strategy": "crt"
+  },
   {
    "side": "SELL",
    "entry": 172.167,
@@ -359,8 +388,8 @@
     172.26
    ],
    "time": 1798734600,
-   "status": "PENDING",
-   "age": 0,
+   "status": "EXPIRED",
+   "age": 1,
    "symbol": "EURJPY",
    "strategy": "fib"
   },
@@ -376,8 +405,8 @@
     162.696
    ],
    "time": 1798734600,
-   "status": "PENDING",
-   "age": 0,
+   "status": "EXPIRED",
+   "age": 1,
    "symbol": "USDJPY",
    "strategy": "fib"
   },
@@ -429,7 +458,7 @@
    "tp": 3559.0,
    "limit": false,
    "time": 1798732800,
-   "status": "OPEN",
+   "status": "SL",
    "age": 0,
    "symbol": "XAUUSD",
    "strategy": "ny"
@@ -645,5 +674,5 @@
    "strategy": "fib"
   }
  ],
- "scanned": 1798735019
+ "scanned": 1798755249
 }
