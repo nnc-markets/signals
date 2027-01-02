@@ -2,7 +2,7 @@
  "v": 2,
  "last": {
   "XAUUSD": 1798753500,
-  "BTCUSD": 1798846200,
+  "BTCUSD": 1798863300,
   "GBPUSD": 1798841700,
   "EURUSD": 1798841700,
   "USDJPY": 1798839900,
@@ -17,19 +17,19 @@
    "updated": 1798754400,
    "backtest": {
     "fib": {
-     "trades": 47,
-     "winRate": 28,
-     "netR": -5.5
+     "trades": 49,
+     "winRate": 27,
+     "netR": -7.5
     },
     "crt": {
-     "trades": 167,
+     "trades": 169,
      "winRate": 33,
-     "netR": -2.5
+     "netR": -4.5
     },
     "smc": {
-     "trades": 51,
-     "winRate": 31,
-     "netR": -3.0
+     "trades": 48,
+     "winRate": 33,
+     "netR": 0.0
     },
     "mss": {
      "trades": 63,
@@ -50,50 +50,50 @@
    "analysis": "15m structure: Bearish (lower high and lower low). Liquidity above 3591.20, below 3581.90."
   },
   "BTCUSD": {
-   "price": 47263.87,
-   "updated": 1798847100,
+   "price": 47121.09,
+   "updated": 1798864200,
    "backtest": {
     "fib": {
-     "trades": 76,
-     "winRate": 26,
-     "netR": -12.2
+     "trades": 72,
+     "winRate": 24,
+     "netR": -17.8
     },
     "crt": {
-     "trades": 227,
-     "winRate": 39,
-     "netR": 44.4
+     "trades": 221,
+     "winRate": 38,
+     "netR": 35.2
     },
     "smc": {
-     "trades": 52,
-     "winRate": 25,
-     "netR": -13.0
+     "trades": 59,
+     "winRate": 24,
+     "netR": -17.0
     },
     "mss": {
-     "trades": 90,
-     "winRate": 39,
-     "netR": 15.0
+     "trades": 87,
+     "winRate": 43,
+     "netR": 24.0
     },
     "crtsmc": {
-     "trades": 5,
-     "winRate": 20,
-     "netR": -2.8
+     "trades": 7,
+     "winRate": 29,
+     "netR": -2.7
     },
     "ny": {
-     "trades": 37,
-     "winRate": 24,
-     "netR": 27.7
+     "trades": 36,
+     "winRate": 25,
+     "netR": 19.4
     }
    },
-   "analysis": "15m structure: Bearish (lower high and lower low). Liquidity above 47916.17, below 47105.99."
+   "analysis": "15m structure: Ranging / mixed. Liquidity above 47331.11, below 47075.89."
   },
   "GBPUSD": {
    "price": 1.2677,
    "updated": 1798842600,
    "backtest": {
     "fib": {
-     "trades": 69,
+     "trades": 68,
      "winRate": 28,
-     "netR": -8.3
+     "netR": -7.3
     },
     "crt": {
      "trades": 197,
@@ -172,7 +172,7 @@
     "crt": {
      "trades": 223,
      "winRate": 28,
-     "netR": -22.6
+     "netR": -22.5
     },
     "smc": {
      "trades": 44,
@@ -218,8 +218,8 @@
     },
     "mss": {
      "trades": 82,
-     "winRate": 32,
-     "netR": -4.0
+     "winRate": 33,
+     "netR": -1.0
     },
     "crtsmc": {
      "trades": 3,
@@ -246,17 +246,17 @@
     "crt": {
      "trades": 215,
      "winRate": 30,
-     "netR": -10.5
+     "netR": -10.3
     },
     "smc": {
-     "trades": 40,
-     "winRate": 35,
-     "netR": 2.0
+     "trades": 41,
+     "winRate": 37,
+     "netR": 4.0
     },
     "mss": {
-     "trades": 82,
-     "winRate": 33,
-     "netR": -1.0
+     "trades": 85,
+     "winRate": 32,
+     "netR": -4.0
     },
     "crtsmc": {
      "trades": 4,
@@ -276,24 +276,24 @@
    "updated": 1798754400,
    "backtest": {
     "fib": {
-     "trades": 47,
-     "winRate": 26,
-     "netR": -8.7
+     "trades": 48,
+     "winRate": 25,
+     "netR": -9.7
     },
     "crt": {
-     "trades": 164,
-     "winRate": 32,
-     "netR": -13.1
+     "trades": 165,
+     "winRate": 31,
+     "netR": -15.4
     },
     "smc": {
-     "trades": 40,
-     "winRate": 32,
-     "netR": -1.0
+     "trades": 39,
+     "winRate": 33,
+     "netR": 0.0
     },
     "mss": {
-     "trades": 69,
-     "winRate": 28,
-     "netR": -12.0
+     "trades": 70,
+     "winRate": 27,
+     "netR": -13.0
     },
     "crtsmc": {
      "trades": 0,
@@ -303,7 +303,7 @@
     "ny": {
      "trades": 39,
      "winRate": 23,
-     "netR": -10.0
+     "netR": -9.9
     }
    },
    "analysis": "15m structure: Ranging / mixed. Liquidity above 27533.8, below 27402.5."
@@ -313,24 +313,24 @@
    "updated": 1798754400,
    "backtest": {
     "fib": {
-     "trades": 36,
-     "winRate": 25,
-     "netR": -7.3
+     "trades": 35,
+     "winRate": 23,
+     "netR": -9.5
     },
     "crt": {
-     "trades": 183,
-     "winRate": 37,
-     "netR": 9.0
+     "trades": 182,
+     "winRate": 36,
+     "netR": 3.2
     },
     "smc": {
-     "trades": 43,
-     "winRate": 44,
-     "netR": 14.0
+     "trades": 44,
+     "winRate": 48,
+     "netR": 19.0
     },
     "mss": {
-     "trades": 63,
-     "winRate": 30,
-     "netR": -6.0
+     "trades": 62,
+     "winRate": 27,
+     "netR": -11.0
     },
     "crtsmc": {
      "trades": 0,
@@ -691,5 +691,5 @@
    "strategy": "fib"
   }
  ],
- "scanned": 1798847786
+ "scanned": 1798864504
 }
